@@ -1,0 +1,5 @@
+{
+  "vuln_type": "stack_buffer_overflow",
+  "location": "0x00401120",
+  "cause": "局部变量缓冲区大小只有 32 字节，但 fgets 却允许读入 256 字节的数据，导致了典型的栈缓冲区溢出漏洞"
+}
